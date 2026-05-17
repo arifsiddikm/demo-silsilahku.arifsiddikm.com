@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a"/>
+      <stop offset="100%" stop-color="#db2777"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background circle -->
+  <circle cx="100" cy="100" r="95" fill="url(#bg)"/>
+
+  <!-- Tree trunk -->
+  <rect x="93" y="120" width="14" height="40" rx="7" fill="rgba(255,255,255,0.9)"/>
+
+  <!-- Root branches -->
+  <path d="M100 155 Q70 165 55 175" stroke="rgba(255,255,255,0.7)" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <path d="M100 155 Q130 165 145 175" stroke="rgba(255,255,255,0.7)" stroke-width="4" fill="none" stroke-linecap="round"/>
+
+  <!-- Main branches -->
+  <path d="M100 120 Q60 100 45 75" stroke="rgba(255,255,255,0.85)" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M100 120 Q140 100 155 75" stroke="rgba(255,255,255,0.85)" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M100 120 Q100 85 100 65" stroke="rgba(255,255,255,0.9)" stroke-width="5" fill="none" stroke-linecap="round"/>
+
+  <!-- Leaf clusters -->
+  <circle cx="45" cy="65" r="22" fill="url(#leaf)" opacity="0.9"/>
+  <circle cx="35" cy="72" r="16" fill="url(#leaf)" opacity="0.8"/>
+  <circle cx="58" cy="58" r="18" fill="url(#leaf)" opacity="0.85"/>
+
+  <circle cx="155" cy="65" r="22" fill="url(#leaf)" opacity="0.9"/>
+  <circle cx="165" cy="72" r="16" fill="url(#leaf)" opacity="0.8"/>
+  <circle cx="142" cy="58" r="18" fill="url(#leaf)" opacity="0.85"/>
+
+  <circle cx="100" cy="50" r="24" fill="url(#leaf)" opacity="0.9"/>
+  <circle cx="88" cy="42" r="17" fill="url(#leaf)" opacity="0.8"/>
+  <circle cx="112" cy="42" r="17" fill="url(#leaf)" opacity="0.8"/>
+
+  <!-- Heart symbol -->
+  <path d="M91 98 C91 94 97 90 100 95 C103 90 109 94 109 98 C109 104 100 110 100 110 C100 110 91 104 91 98Z" fill="rgba(255,255,255,0.95)"/>
+</svg>
